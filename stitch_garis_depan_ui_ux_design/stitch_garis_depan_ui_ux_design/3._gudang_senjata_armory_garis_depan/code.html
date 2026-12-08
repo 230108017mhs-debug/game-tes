@@ -1,0 +1,342 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3. Gudang Senjata (Armory) — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="min-h-[1024px] w-full bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Consistent Top Header with Back Button -->
+    <header class="flex items-center justify-between px-gutter-xl py-gutter-md bg-surface-container-low border-b border-outline">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali ke Beranda" class="min-w-[48px] min-h-[48px] bg-surface-container-high text-on-surface border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase tracking-wide">
+            GUDANG SENJATA
+          </h1>
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">MODIFIKASI &amp; PENINGKATAN PERSENJATAAN</span>
+        </div>
+      </div>
+
+      <!-- Currency & Offline Status -->
+      <div class="flex items-center gap-gutter-md">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-secondary-container text-on-secondary-container border border-secondary uppercase">
+          <span class="w-2 h-2 rounded-full bg-health"></span>
+          <span data-design-text-token="label-sm" class="text-label-sm">MODE OFFLINE</span>
+        </span>
+
+        <div class="min-h-[48px] px-4 bg-surface-container border border-outline [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">monetization_on</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">14.850</span>
+        </div>
+
+        <div class="min-h-[48px] px-4 bg-surface-container border border-outline [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">military_tech</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">42</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Category Tabs -->
+    <div class="px-gutter-xl pt-gutter-md">
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+        <div role="tablist" aria-label="Kategori Senjata" class="grid grid-cols-7 gap-gutter-sm bg-surface-container-low p-1.5 border border-outline">
+          <button role="tab" aria-selected="true" tabindex="0" class="min-h-[48px] px-3 bg-primary text-on-primary font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">Senapan Serbu</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-3 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">SMG</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-3 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">Shotgun</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-3 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">Penembak Jitu</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-3 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">Senapan Mesin</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-3 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">Pistol</span>
+          </button>
+          <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-3 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">Peledak</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main 3-Column Armory Workspace -->
+    <main class="flex-1 grid grid-cols-12 gap-gutter-lg px-gutter-xl py-gutter-lg items-stretch">
+      <!-- Left Column: Weapon Selector List -->
+      <aside class="col-span-3 flex flex-col gap-gutter-md bg-surface-container-low border border-outline p-3">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase">DAFTAR SENAPAN SERBU</span>
+          <span data-design-text-token="label-sm" class="text-label-sm text-primary tabular-nums">4 UNIT</span>
+        </div>
+
+        <!-- Active Equipped Weapon -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="min-h-[64px] bg-surface-container-high border-2 border-primary p-3 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center justify-between gap-2 cursor-pointer">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">AK-47 NUSANTARA</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Lv. 3 • Kaliber 7.62mm</p>
+          </div>
+          <span class="px-2 py-0.5 bg-primary text-on-primary text-label-sm uppercase">DIPAKAI</span>
+        </div>
+
+        <!-- Owned Weapon 2 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="min-h-[64px] bg-surface-container-high border border-outline hover:border-primary p-3 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center justify-between gap-2 cursor-pointer">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">SS2-V4 TAKTIS</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Lv. 2 • Kaliber 5.56mm</p>
+          </div>
+          <span class="px-2 py-0.5 bg-secondary-container text-on-secondary-container border border-secondary text-label-sm uppercase">DIMILIKI</span>
+        </div>
+
+        <!-- Purchasable Weapon -->
+        <div role="option" aria-selected="false" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="min-h-[64px] bg-surface-container-high border border-outline hover:border-primary p-3 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center justify-between gap-2 cursor-pointer">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">M4A1 KARABIN</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-primary tabular-nums">4.200 Koin</p>
+          </div>
+          <span class="material-symbols-outlined text-primary text-[20px]">shopping_bag</span>
+        </div>
+
+        <!-- Locked Weapon -->
+        <div role="option" aria-selected="false" aria-disabled="true" tabindex="-1" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="min-h-[64px] bg-surface-container-high border border-outline-variant p-3 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center justify-between gap-2">
+          <div class="flex flex-col">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant uppercase">SCAR-H BERAT</h3>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Buka di Misi 08</p>
+          </div>
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]">lock</span>
+        </div>
+      </aside>
+
+      <!-- Center Column: Large Weapon Preview -->
+      <section class="col-span-5 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-start justify-between">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-md" class="text-label-md text-primary uppercase tracking-wider">SENAPAN SERBU • TINGKAT 3/5</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase">AK-47 NUSANTARA</h2>
+          </div>
+          <span class="px-3 py-1 bg-primary-container text-on-primary-container border border-primary text-label-md uppercase">TERPASANG</span>
+        </div>
+
+        <!-- Large Weapon Image Container -->
+        <div class="relative flex-1 min-h-[300px] bg-surface border border-outline-variant overflow-hidden flex items-center justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUab30w_bUEKQTa3PM_K7A0OCHMDqsCtI595Tr-Z2UUVK1BwhPzn1FDXMVDSAE_w0QFjX7fUAenS-_MdOc828FGPjj6tibHjyETcuVyVoqJ8ktRwH-rDhnx5xTLaV1Dz3lEGrCnJwrTNjtUwP_LS2H0iJT4A3hlKeXK0ogI8FzoPGVRztWNX9wGae1zcBrmfooJ8otSbRDg9piFJXL1tGdC0-w4BoXmY_CinaYFFOJ713WFsLBApj_Yb_t_wk4DQ" alt="Pratinjau senjata AK-47 Nusantara" class="w-full h-full object-cover object-center">
+          <div class="absolute bottom-3 left-3 bg-surface-container/90 border border-outline px-3 py-1">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">GESER UNTUK MEMUTAR 360°</span>
+          </div>
+        </div>
+
+        <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+          Senapan serbu andal dengan daya henti tinggi dan ketahanan luar biasa di medan berlumpur maupun gurun berdebu.
+        </p>
+      </section>
+
+      <!-- Right Column: Stat Bars, Attachments, Action Buttons -->
+      <aside class="col-span-4 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <!-- Stat Bars -->
+        <div class="flex flex-col gap-gutter-md">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase border-b border-outline-variant pb-1.5">
+            STATISTIK SENJATA
+          </h3>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-label-md">
+              <span data-design-text-token="label-md" class="text-on-surface-variant uppercase">DAYA</span>
+              <span data-design-text-token="label-md" class="text-on-surface tabular-nums">84 <span class="text-health">+6</span></span>
+            </div>
+            <div class="h-2.5 bg-surface-container-low border border-outline">
+              <div class="h-full w-[84%] bg-primary"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-label-md">
+              <span data-design-text-token="label-md" class="text-on-surface-variant uppercase">AKURASI</span>
+              <span data-design-text-token="label-md" class="text-on-surface tabular-nums">76</span>
+            </div>
+            <div class="h-2.5 bg-surface-container-low border border-outline">
+              <div class="h-full w-[76%] bg-primary"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-label-md">
+              <span data-design-text-token="label-md" class="text-on-surface-variant uppercase">KECEPATAN TEMBAK</span>
+              <span data-design-text-token="label-md" class="text-on-surface tabular-nums">72</span>
+            </div>
+            <div class="h-2.5 bg-surface-container-low border border-outline">
+              <div class="h-full w-[72%] bg-primary"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <div class="flex justify-between text-label-md">
+              <span data-design-text-token="label-md" class="text-on-surface-variant uppercase">MAGASIN</span>
+              <span data-design-text-token="label-md" class="text-on-surface tabular-nums">30 / 120</span>
+            </div>
+            <div class="h-2.5 bg-surface-container-low border border-outline">
+              <div class="h-full w-[65%] bg-health"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Attachments -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase border-b border-outline-variant pb-1.5">
+            MODIFIKASI (ATTACHMENT)
+          </h3>
+          <div role="listbox" aria-label="Pilihan Modifikasi" class="grid grid-cols-2 gap-gutter-sm">
+            <div role="option" aria-selected="true" tabindex="0" class="min-h-[48px] px-3 py-1.5 bg-primary-container border border-primary text-on-primary-container flex items-center gap-2 text-left cursor-pointer">
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">center_focus_strong</span>
+              <div class="flex flex-col">
+                <p data-design-text-token="label-md" class="text-label-md uppercase leading-tight">TELESKOP</p>
+                <p data-design-text-token="label-sm" class="text-label-sm text-primary leading-tight">Holografik 1x</p>
+              </div>
+            </div>
+
+            <div role="option" aria-selected="false" tabindex="0" class="min-h-[48px] px-3 py-1.5 bg-surface-container-high border border-outline hover:border-primary text-on-surface flex items-center gap-2 text-left cursor-pointer">
+              <span class="material-symbols-outlined text-on-surface-variant text-[18px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">volume_off</span>
+              <div class="flex flex-col">
+                <p data-design-text-token="label-md" class="text-label-md uppercase leading-tight">PEREDAM</p>
+                <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant leading-tight">Kosong</p>
+              </div>
+            </div>
+
+            <div role="option" aria-selected="true" tabindex="0" class="min-h-[48px] px-3 py-1.5 bg-primary-container border border-primary text-on-primary-container flex items-center gap-2 text-left cursor-pointer">
+              <span class="material-symbols-outlined text-primary text-[18px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">pan_tool</span>
+              <div class="flex flex-col">
+                <p data-design-text-token="label-md" class="text-label-md uppercase leading-tight">PEGANGAN</p>
+                <p data-design-text-token="label-sm" class="text-label-sm text-primary leading-tight">Vertikal Taktis</p>
+              </div>
+            </div>
+
+            <div role="option" aria-selected="false" tabindex="0" class="min-h-[48px] px-3 py-1.5 bg-surface-container-high border border-outline hover:border-primary text-on-surface flex items-center gap-2 text-left cursor-pointer">
+              <span class="material-symbols-outlined text-on-surface-variant text-[18px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">inventory_2</span>
+              <div class="flex flex-col">
+                <p data-design-text-token="label-md" class="text-label-md uppercase leading-tight">MAGASIN</p>
+                <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant leading-tight">45 Peluru</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Buttons: Beli, Tingkatkan, Pakai -->
+        <div class="grid grid-cols-3 gap-gutter-sm pt-1">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-[48px] px-3 py-2 bg-surface-container-high text-on-surface font-label uppercase border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex flex-col items-center justify-center cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">BELI</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary tabular-nums">1.200 Koin</span>
+          </button>
+
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-[48px] px-3 py-2 bg-surface-container-high text-on-surface font-label uppercase border border-secondary hover:border-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex flex-col items-center justify-center cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">TINGKATKAN</span>
+            <span data-design-text-token="label-sm" class="text-label-sm text-health tabular-nums">850 Koin</span>
+          </button>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-[48px] px-4 py-2 bg-primary text-on-primary font-headline uppercase border border-primary/80 hover:bg-primary/90 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center justify-center cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">PAKAI</span>
+          </button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+
+</body></html>

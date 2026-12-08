@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D. HUD Mengemudi — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="relative min-h-[1024px] w-full overflow-hidden bg-surface select-none pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Third-Person Driving Gameplay Background -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDN7AT-X9WH9Af28MFq8Y3Lo_6VDzNgBHdJvYK61s6pDEHb8qnsup9Onr2dKpvgp-Cv98ACp4yxBeUwdLGM2-a-pzhd8X0FqdQp6oqiEW5y9-R08_O56K3aaoutxiIMplDCOor-ZwA1hoSbsE7kK8-LwNZOqUrBKqdpz8I6b8pRM3oUdagLiPnSheDw7jVm4jPmgaUXbNEH23ErvG6-XfS3pNnUSWNDPKBNljOqROZm3y8FAP8vL_tlmDcS" alt="HUD mengemudi Jip Taktis Garis Depan" class="absolute inset-0 w-full h-full object-cover object-center">
+
+    <!-- TOP HUD ROW -->
+    <header class="relative z-10 flex items-start justify-between px-gutter-xl pt-gutter-lg">
+      <!-- Top Left: Vehicle Health & Fuel Gauge -->
+      <div class="bg-surface-container/90 border border-outline p-3 w-72 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col gap-2">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-md" class="text-label-md text-primary uppercase">JIP TAKTIS • KURSI 1/4</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-health tabular-nums">92 / 100</span>
+        </div>
+        <div class="h-3 bg-surface-container-low border border-outline">
+          <div class="h-full w-[92%] bg-health"></div>
+        </div>
+
+        <div class="flex items-center justify-between pt-0.5">
+          <div class="flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">local_gas_station</span>
+            <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase">BAHAN BAKAR</span>
+          </div>
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface tabular-nums">84%</span>
+        </div>
+        <div class="h-2 bg-surface-container-low border border-outline">
+          <div class="h-full w-[84%] bg-primary"></div>
+        </div>
+      </div>
+
+      <!-- Top Center: Objective Banner -->
+      <div class="bg-surface-container/90 border border-outline px-5 py-2 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex items-center gap-3">
+        <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">route</span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">TEROBOS BLOKADE JALAN LEMBAH • 320m</span>
+      </div>
+
+      <!-- Top Right: Minimap + Pause -->
+      <div class="flex items-start gap-gutter-md">
+        <div class="relative w-36 h-36 bg-surface-container/90 border-2 border-outline overflow-hidden [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)]">
+          <div class="absolute inset-0 opacity-25 bg-[linear-gradient(to_right,#5C6B3A_1px,transparent_1px),linear-gradient(to_bottom,#5C6B3A_1px,transparent_1px)] bg-[size:18px_18px]"></div>
+          <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3.5 h-3.5 bg-primary rotate-45 border border-on-primary"></div>
+          <span class="absolute top-4 left-10 w-2.5 h-2.5 rounded-full bg-danger border border-on-danger"></span>
+          <span class="absolute top-8 right-6 w-2.5 h-2.5 rounded-full bg-danger border border-on-danger"></span>
+          <span data-design-text-token="label-sm" class="absolute bottom-1 left-2 text-label-sm text-on-surface-variant uppercase">UTARA</span>
+        </div>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Jeda Permainan" class="min-w-12 min-h-12 bg-surface-container-high text-on-surface border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- BOTTOM HUD ROW -->
+    <footer class="fixed bottom-0 left-0 right-0 z-10 flex items-end justify-between px-gutter-xl pb-gutter-lg pointer-events-none">
+      <!-- Bottom Left: Steering Buttons -->
+      <div class="pointer-events-auto flex items-center gap-gutter-md">
+        <button type="button" aria-label="Belok Kiri" class="w-20 h-20 bg-surface-container/90 border-2 border-outline hover:border-primary text-on-surface [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[32px]">chevron_left</span>
+          <span data-design-text-token="label-sm" class="text-label-sm uppercase">KIRI</span>
+        </button>
+        <button type="button" aria-label="Belok Kanan" class="w-20 h-20 bg-surface-container/90 border-2 border-outline hover:border-primary text-on-surface [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[32px]">chevron_right</span>
+          <span data-design-text-token="label-sm" class="text-label-sm uppercase">KANAN</span>
+        </button>
+      </div>
+
+      <!-- Bottom Center: Speedometer & Vehicle Actions -->
+      <div class="pointer-events-auto flex items-end gap-gutter-md">
+        <div class="bg-surface-container/90 border border-outline px-6 py-2.5 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex items-center gap-2">
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">72</span>
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase">KM/J</span>
+        </div>
+
+        <button type="button" class="min-h-14 px-4 bg-surface-container/90 border border-outline hover:border-primary text-on-surface [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2 cursor-pointer">
+          <span class="material-symbols-outlined text-primary text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">airline_seat_recline_normal</span>
+          <span data-design-text-token="label-md" class="text-label-md uppercase">GANTI KURSI</span>
+        </button>
+
+        <button type="button" class="min-h-14 px-4 bg-danger border border-danger text-on-danger [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2 cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">logout</span>
+          <span data-design-text-token="label-md" class="text-label-md uppercase">KELUAR KENDARAAN</span>
+        </button>
+      </div>
+
+      <!-- Bottom Right: Brake & Gas Pedals -->
+      <div class="pointer-events-auto flex items-end gap-gutter-md">
+        <button type="button" aria-label="Rem" class="w-20 h-20 bg-surface-container/90 border-2 border-danger text-on-surface hover:bg-danger [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex flex-col items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[28px]">pan_tool</span>
+          <span data-design-text-token="label-md" class="text-label-md uppercase">REM</span>
+        </button>
+
+        <button type="button" aria-label="Gas" class="w-24 h-28 bg-primary/90 border-2 border-on-primary/30 text-on-primary hover:bg-primary [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col items-center justify-center shadow-xl cursor-pointer">
+          <span class="material-symbols-outlined text-[32px]">arrow_upward</span>
+          <span data-design-text-token="label-lg" class="text-label-lg uppercase">GAS</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

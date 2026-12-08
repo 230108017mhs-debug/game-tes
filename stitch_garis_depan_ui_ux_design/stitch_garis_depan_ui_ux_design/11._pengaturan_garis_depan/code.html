@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>11. Pengaturan — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="min-h-[1024px] w-full bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Consistent Top Header -->
+    <header class="flex items-center justify-between px-gutter-xl py-gutter-md bg-surface-container-low border-b border-outline">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali" class="min-w-12 min-h-12 bg-surface-container-high text-on-surface border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase tracking-wide">
+            PENGATURAN SISTEM
+          </h1>
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">KONTROL, GRAFIS, SUARA &amp; BAHASA</span>
+        </div>
+      </div>
+
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-secondary-container text-on-secondary-container border border-secondary uppercase">
+        <span class="w-2 h-2 rounded-full bg-health"></span>
+        <span data-design-text-token="label-sm" class="text-label-sm">MODE OFFLINE</span>
+      </span>
+    </header>
+
+    <!-- Settings Tabs -->
+    <div class="px-gutter-xl pt-gutter-md">
+      <div role="tablist" aria-label="Kategori Pengaturan" class="grid grid-cols-4 gap-gutter-sm bg-surface-container-low p-1.5 border border-outline">
+        <button role="tab" id="tab-kontrol" aria-selected="true" aria-controls="panel-kontrol" tabindex="0" class="min-h-12 px-4 bg-primary text-on-primary font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">KONTROL</span>
+        </button>
+        <button role="tab" id="tab-grafis" aria-selected="false" aria-controls="panel-grafis" tabindex="-1" class="min-h-12 px-4 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">GRAFIS</span>
+        </button>
+        <button role="tab" id="tab-suara" aria-selected="false" aria-controls="panel-suara" tabindex="-1" class="min-h-12 px-4 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">SUARA</span>
+        </button>
+        <button role="tab" id="tab-bahasa" aria-selected="false" aria-controls="panel-bahasa" tabindex="-1" class="min-h-12 px-4 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">BAHASA</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Active Panel: KONTROL -->
+    <main role="tabpanel" id="panel-kontrol" aria-labelledby="tab-kontrol" class="flex-1 grid grid-cols-12 gap-gutter-lg px-gutter-xl py-gutter-lg items-stretch">
+      <!-- Left: Sensitivity & Aim Controls -->
+      <section class="col-span-6 bg-surface-container border border-outline p-6 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase border-b border-outline-variant pb-2">
+          SENSITIVITAS &amp; BIDIKAN
+        </h2>
+
+        <div class="flex flex-col gap-gutter-lg flex-1">
+          <!-- Camera Sensitivity -->
+          <div class="flex flex-col gap-2">
+            <div class="flex justify-between">
+              <span data-design-text-token="label-lg" class="text-label-lg text-on-surface uppercase">SENSITIVITAS KAMERA</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">65%</span>
+            </div>
+            <div class="h-3 bg-surface-container-low border border-outline relative">
+              <div class="h-full w-[65%] bg-primary"></div>
+            </div>
+          </div>
+
+          <!-- ADS Sensitivity -->
+          <div class="flex flex-col gap-2">
+            <div class="flex justify-between">
+              <span data-design-text-token="label-lg" class="text-label-lg text-on-surface uppercase">SENSITIVITAS TEROPONG (BIDIK)</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">45%</span>
+            </div>
+            <div class="h-3 bg-surface-container-low border border-outline relative">
+              <div class="h-full w-[45%] bg-primary"></div>
+            </div>
+          </div>
+
+          <!-- Driving Sensitivity -->
+          <div class="flex flex-col gap-2">
+            <div class="flex justify-between">
+              <span data-design-text-token="label-lg" class="text-label-lg text-on-surface uppercase">SENSITIVITAS KEMUDI KENDARAAN</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">75%</span>
+            </div>
+            <div class="h-3 bg-surface-container-low border border-outline relative">
+              <div class="h-full w-[75%] bg-primary"></div>
+            </div>
+          </div>
+
+          <!-- Toggles -->
+          <div class="grid grid-cols-2 gap-gutter-md pt-2">
+            <div class="min-h-14 bg-surface-container-high border border-outline px-4 flex items-center justify-between">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface uppercase">BANTU BIDIK (AIM ASSIST)</span>
+              <span class="px-2.5 py-1 bg-health text-on-health text-label-sm uppercase">AKTIF</span>
+            </div>
+            <div class="min-h-14 bg-surface-container-high border border-outline px-4 flex items-center justify-between">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface uppercase">GIROSKOP</span>
+              <span class="px-2.5 py-1 bg-surface-container border border-outline text-on-surface-variant text-label-sm uppercase">MATI</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: HUD Button Layout Editor Preview -->
+      <section class="col-span-6 bg-surface-container border border-outline p-6 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase">EDITOR TATA LETAK TOMBOL</h2>
+          <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase">PROFIL 1: STANDAR</span>
+        </div>
+
+        <div class="relative flex-1 min-h-[260px] bg-surface border border-outline p-4 flex flex-col justify-between">
+          <div class="flex justify-between">
+            <span class="px-3 py-1 bg-surface-container-high border border-outline text-label-sm text-health uppercase">DARAH &amp; ARMOR</span>
+            <span class="px-3 py-1 bg-surface-container-high border border-outline text-label-sm text-on-surface uppercase">MINIMAP</span>
+          </div>
+          <div class="flex justify-between items-end">
+            <div class="w-20 h-20 rounded-full border-2 border-primary bg-surface-container-high flex items-center justify-center">
+              <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase">GERAK</span>
+            </div>
+            <div class="flex items-end gap-2">
+              <span class="px-3 py-2 bg-surface-container-high border border-outline text-label-sm text-on-surface uppercase">BIDIK</span>
+              <span class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center text-label-sm uppercase">TEMBAK</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-gutter-md">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-12 px-5 bg-surface-container-high text-on-surface border border-outline hover:border-primary font-label uppercase cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">ATUR ULANG</span>
+          </button>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-12 px-6 bg-primary text-on-primary font-headline uppercase border border-primary/80 hover:bg-primary/90 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">BUKA EDITOR HUD</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Inactive Tab Panels (hidden) -->
+    <section role="tabpanel" id="panel-grafis" aria-labelledby="tab-grafis" hidden class="p-6">
+      <p class="text-body-md text-on-surface-variant">Pengaturan Grafis: Rendah, Sedang, Tinggi, Bayangan.</p>
+    </section>
+    <section role="tabpanel" id="panel-suara" aria-labelledby="tab-suara" hidden class="p-6">
+      <p class="text-body-md text-on-surface-variant">Pengaturan Suara: Musik dan Efek Suara.</p>
+    </section>
+    <section role="tabpanel" id="panel-bahasa" aria-labelledby="tab-bahasa" hidden class="p-6">
+      <p class="text-body-md text-on-surface-variant">Pengaturan Bahasa: Bahasa Indonesia.</p>
+    </section>
+  </div>
+
+
+</body></html>

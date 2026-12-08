@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>14. Pencapaian &amp; Statistik — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="min-h-[1024px] w-full bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Consistent Top Header -->
+    <header class="flex items-center justify-between px-gutter-xl py-gutter-md bg-surface-container-low border-b border-outline">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali ke Beranda" class="min-w-12 min-h-12 bg-surface-container-high text-on-surface border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase tracking-wide">
+            PENCAPAIAN &amp; STATISTIK
+          </h1>
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">REKAM JEJAK OPERASI SERSAN PRATAMA</span>
+        </div>
+      </div>
+
+      <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-secondary-container text-on-secondary-container border border-secondary uppercase">
+        <span class="w-2 h-2 rounded-full bg-health"></span>
+        <span data-design-text-token="label-sm" class="text-label-sm">MODE OFFLINE</span>
+      </span>
+    </header>
+
+    <!-- Main 2-Column Statistics & Achievements -->
+    <main class="flex-1 grid grid-cols-12 gap-gutter-lg px-gutter-xl py-gutter-lg items-stretch">
+      <!-- Left Column: Combat Statistics -->
+      <section class="col-span-5 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase border-b border-outline-variant pb-2">
+          STATISTIK PERTEMPURAN
+        </h2>
+
+        <div class="grid grid-cols-2 gap-gutter-md flex-1">
+          <div class="bg-surface-container-low border border-outline-variant p-4 flex flex-col justify-between">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">TOTAL ELIMINASI</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">1.284</span>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant p-4 flex flex-col justify-between">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">RASIO K/D</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-health tabular-nums">3.42</span>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant p-4 flex flex-col justify-between">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">AKURASI RATA-RATA</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">64%</span>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant p-4 flex flex-col justify-between">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">MISI SELESAI</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">3 / 15</span>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant p-4 flex flex-col justify-between">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">KENDARAAN HANCUR</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">47</span>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant p-4 flex flex-col justify-between">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">WAKTU TEMPUR</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface tabular-nums">14j 22m</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Achievements List -->
+      <section class="col-span-7 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase">DAFTAR PENCAPAIAN</h2>
+          <span data-design-text-token="label-md" class="text-label-md text-primary uppercase tabular-nums">18 / 45 SELESAI</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md flex-1 justify-between">
+          <!-- Achievement 1 (Completed) -->
+          <div class="bg-surface-container-high border border-health p-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-health text-on-health flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">workspace_premium</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">PENEMBAK JITU NUSANTARA</h3>
+                <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Capai 100 tembakan kepala tepat sasaran di mode kampanye.</p>
+              </div>
+            </div>
+            <span class="px-3 py-1 bg-health text-on-health text-label-sm uppercase shrink-0">SELESAI • +5 MEDALI</span>
+          </div>
+
+          <!-- Achievement 2 (In Progress) -->
+          <div class="bg-surface-container-high border border-outline p-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 flex-1">
+              <div class="w-12 h-12 bg-surface-container border border-outline flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">local_fire_department</span>
+              </div>
+              <div class="flex flex-col gap-1.5 flex-1">
+                <div class="flex items-center justify-between">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">PENGHANCUR BAJA</h3>
+                  <span data-design-text-token="label-md" class="text-label-md text-primary tabular-nums">47 / 50</span>
+                </div>
+                <div class="h-2 bg-surface-container-low border border-outline">
+                  <div class="h-full w-[94%] bg-primary"></div>
+                </div>
+              </div>
+            </div>
+            <span class="px-3 py-1 bg-primary-container text-on-primary-container border border-primary text-label-sm uppercase shrink-0">+1.000 KOIN</span>
+          </div>
+
+          <!-- Achievement 3 (In Progress) -->
+          <div class="bg-surface-container-high border border-outline p-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 flex-1">
+              <div class="w-12 h-12 bg-surface-container border border-outline flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-primary text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">directions_car</span>
+              </div>
+              <div class="flex flex-col gap-1.5 flex-1">
+                <div class="flex items-center justify-between">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">PENGEMUDI TAKTIS</h3>
+                  <span data-design-text-token="label-md" class="text-label-md text-primary tabular-nums">6 / 8 KENDARAAN</span>
+                </div>
+                <div class="h-2 bg-surface-container-low border border-outline">
+                  <div class="h-full w-[75%] bg-primary"></div>
+                </div>
+              </div>
+            </div>
+            <span class="px-3 py-1 bg-primary-container text-on-primary-container border border-primary text-label-sm uppercase shrink-0">+4 MEDALI</span>
+          </div>
+
+          <!-- Achievement 4 (In Progress) -->
+          <div class="bg-surface-container-high border border-outline p-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 flex-1">
+              <div class="w-12 h-12 bg-surface-container border border-outline flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-on-surface-variant text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">military_tech</span>
+              </div>
+              <div class="flex flex-col gap-1.5 flex-1">
+                <div class="flex items-center justify-between">
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">VETERAN GARIS DEPAN</h3>
+                  <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant tabular-nums">3 / 15 MISI</span>
+                </div>
+                <div class="h-2 bg-surface-container-low border border-outline">
+                  <div class="h-full w-[20%] bg-health"></div>
+                </div>
+              </div>
+            </div>
+            <span class="px-3 py-1 bg-secondary-container text-on-secondary-container border border-secondary text-label-sm uppercase shrink-0">+10 MEDALI</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

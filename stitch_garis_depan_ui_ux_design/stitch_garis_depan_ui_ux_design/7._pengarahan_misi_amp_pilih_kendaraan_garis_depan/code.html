@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. Pengarahan Misi &amp; Pilih Kendaraan — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="min-h-[1024px] w-full bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Consistent Top Header -->
+    <header class="flex items-center justify-between px-gutter-xl py-gutter-md bg-surface-container-low border-b border-outline">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali ke Peta Kampanye" class="min-w-[48px] min-h-[48px] bg-surface-container-high text-on-surface border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase tracking-wide">
+            PENGARAHAN MISI 04: BENTENG RIMBA
+          </h1>
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">WILAYAH HUTAN TROPIS • SEKTOR TIMUR</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-secondary-container text-on-secondary-container border border-secondary uppercase">
+          <span class="w-2 h-2 rounded-full bg-health"></span>
+          <span data-design-text-token="label-sm" class="text-label-sm">MODE OFFLINE</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Briefing & Vehicle Selection -->
+    <main class="flex-1 grid grid-cols-12 gap-gutter-lg px-gutter-xl py-gutter-lg items-stretch">
+      <!-- Left Column: Recon Map Preview, Story, Objectives, Enemy Strength -->
+      <section class="col-span-6 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <!-- Map Preview -->
+        <div class="relative h-56 bg-surface border border-outline-variant overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCiaTTpSGjjNXG2e8oOByPWnZnWGSqlybz-kPVOTFYD_MQdae1vRRpuq8pUTSItmRgZMF9iFcg1qj64NrIG1LXercRYPLm1X-Zqyv_8GCFH8q0WeJSS7O85evk6SdRz7kCoKplFGzCcE_Cyil1rf0v4UOyIrzjqkfCgKfNo0rk5L-y0IPr3dyA1Y3QEPebT1ZD2eezZJxwxko8KH6l1OQaLHOU0ujg-PVenPeVJKvPlaByj4hAlw2JV0hK5sHuNVw" alt="Foto pengintaian udara Benteng Rimba" class="w-full h-full object-cover object-center">
+          <div class="absolute top-3 left-3 bg-surface-container/90 border border-outline px-3 py-1">
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase">PENGINTAIAN UDARA • 05:40 WIB</span>
+          </div>
+        </div>
+
+        <!-- Story Text -->
+        <div class="flex flex-col gap-1">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-primary uppercase">SITUASI LAPANGAN</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface">
+            Pasukan musuh menguasai menara komunikasi di Lembah Rimba dan memblokir jalur suplai darat. Terobos garis pertahanan depan sebelum konvoi lapis baja musuh tiba.
+          </p>
+        </div>
+
+        <!-- Objectives & Enemy Strength -->
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="bg-surface-container-low border border-outline-variant p-3.5 flex flex-col gap-2">
+            <span data-design-text-token="label-md" class="text-label-md text-primary uppercase">OBJEKTIF UTAMA</span>
+            <ul class="flex flex-col gap-1.5 text-body-md text-on-surface">
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-[16px]">check_box_outline_blank</span>
+                <span>Rebut Menara Radio Musuh</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-[16px]">check_box_outline_blank</span>
+                <span>Hancurkan 2 Pos Artileri</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-[16px]">check_box_outline_blank</span>
+                <span>Bertahan Hingga Evakuasi</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-surface-container-low border border-outline-variant p-3.5 flex flex-col justify-between gap-2">
+            <div class="flex flex-col gap-1">
+              <span data-design-text-token="label-md" class="text-label-md bg-danger text-on-danger px-2 py-0.5 self-start uppercase">KEKUATAN MUSUH</span>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface">18 Infanteri Bersenjata</p>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface">2 Jip Patroli + 1 Penembak Jitu</p>
+            </div>
+            <div class="border-t border-outline-variant pt-2">
+              <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">SENJATA DISARANKAN</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-health uppercase">AK-47 NUSANTARA</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Difficulty, Rewards, PILIH KENDARAAN, BERANGKAT -->
+      <aside class="col-span-6 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <!-- Difficulty Selector -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase">TINGKAT KESULITAN</span>
+          <div role="radiogroup" aria-label="Tingkat Kesulitan" class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" class="min-h-[48px] bg-surface-container-high border border-outline hover:border-primary text-on-surface-variant font-label uppercase cursor-pointer">
+              <span data-design-text-token="label-lg" class="text-label-lg">MUDAH</span>
+            </button>
+            <button type="button" class="min-h-[48px] bg-primary text-on-primary border border-primary font-label uppercase cursor-pointer">
+              <span data-design-text-token="label-lg" class="text-label-lg">NORMAL</span>
+            </button>
+            <button type="button" class="min-h-[48px] bg-surface-container-high border border-outline hover:border-danger text-on-surface-variant font-label uppercase cursor-pointer">
+              <span data-design-text-token="label-lg" class="text-label-lg">SULIT</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Rewards -->
+        <div class="grid grid-cols-3 gap-gutter-sm bg-surface-container-low border border-outline-variant p-3">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">HADIAH KOIN</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-primary tabular-nums">+1.200</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">MEDALI</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">+3 MEDALI</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">BONUS XP</span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-health tabular-nums">+850 XP</span>
+          </div>
+        </div>
+
+        <!-- Screen C: PILIH KENDARAAN -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase">PILIH KENDARAAN MISI</h3>
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase">WAJIB UNTUK RUTE LEMBAH</span>
+          </div>
+
+          <div role="listbox" aria-label="Pilih Kendaraan" class="grid grid-cols-3 gap-gutter-sm">
+            <!-- Recommended & Selected Vehicle -->
+            <div role="option" aria-selected="true" tabindex="0" class="min-h-[112px] bg-surface-container-high border-2 border-primary p-3 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex flex-col justify-between cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-primary text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">directions_car</span>
+                <span class="px-1.5 py-0.5 bg-primary text-on-primary text-label-sm uppercase">DISARANKAN</span>
+              </div>
+              <div class="flex flex-col">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">JIP TAKTIS</h4>
+                <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Senapan Mesin • 4 Kursi</p>
+              </div>
+            </div>
+
+            <!-- Alternative Owned Vehicle -->
+            <div role="option" aria-selected="false" tabindex="0" class="min-h-[112px] bg-surface-container-high border border-outline hover:border-primary p-3 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex flex-col justify-between cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-on-surface text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">two_wheeler</span>
+                <span class="px-1.5 py-0.5 bg-secondary-container text-on-secondary-container border border-secondary text-label-sm uppercase">SIAP</span>
+              </div>
+              <div class="flex flex-col">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-on-surface uppercase">MOTOR TRAIL</h4>
+                <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Sangat Cepat • Tanpa Baja</p>
+              </div>
+            </div>
+
+            <!-- Locked Vehicle -->
+            <div role="option" aria-selected="false" aria-disabled="true" tabindex="-1" class="min-h-[112px] bg-surface-container-high border border-outline-variant p-3 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex flex-col justify-between">
+              <div class="flex items-center justify-between">
+                <span class="material-symbols-outlined text-on-surface-variant text-[22px]">local_shipping</span>
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]">lock</span>
+              </div>
+              <div class="flex flex-col">
+                <h4 data-design-text-token="title-md" class="font-title text-title-md text-on-surface-variant uppercase">TANK TEMPUR</h4>
+                <p data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant">Buka di Misi 10</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Launch Button -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full min-h-[60px] px-6 py-3 bg-primary text-on-primary font-headline uppercase tracking-wider border border-primary/80 hover:bg-primary/90 [clip-path:polygon(12px_0,100%_0,100%_calc(100%-12px),calc(100%-12px)_100%,0_100%,0_12px)] flex items-center justify-center gap-3 cursor-pointer">
+          <span class="material-symbols-outlined text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">rocket_launch</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md">BERANGKAT</span>
+        </button>
+      </aside>
+    </main>
+  </div>
+
+
+</body></html>

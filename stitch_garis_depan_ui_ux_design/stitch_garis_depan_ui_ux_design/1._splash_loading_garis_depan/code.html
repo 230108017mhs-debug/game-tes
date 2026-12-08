@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. Splash &amp; Loading — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .tactical-grain {
+      background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 3px);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <main class="relative min-h-[1024px] w-full overflow-hidden flex flex-col justify-between bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Background Key Art -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCviuA8gtFUkyUyUTcGYbldo4CsTcb5MkUil-QD5IJ-CzV0hbtBqvXaf7X7A37PFQ4SNPsKd8k8YRtsVNUeEtRQzKdpHZIJniUT3egE-9eu0LV05wUZeiJvASUYmIHpvVUafAplrdZHI3YLtLmarOTDt1f4-qo_P-eAS-FdbXo0QlTMXu_nt5BxF15rWQVFHMqwIpj5WIIGH73EE9Rhb5NwAM5kGnH7iyQcSdDXP_YjPAReXK6Z61Zwi4W-cTI" alt="Pasukan Garis Depan di medan pertempuran" class="absolute inset-0 w-full h-full object-cover object-center">
+    <!-- Gritty Cinematic Scrim & Film Scanlines -->
+    <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/55 to-surface/70"></div>
+    <div class="absolute inset-0 bg-gradient-to-r from-surface/85 via-transparent to-surface/60"></div>
+    <div class="absolute inset-0 tactical-grain pointer-events-none"></div>
+
+    <!-- Top Status Bar -->
+    <header class="relative z-10 flex items-center justify-between px-gutter-xl pt-gutter-xl">
+      <div class="flex items-center gap-gutter-md">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-secondary-container text-on-secondary-container border border-secondary uppercase">
+          <span class="w-2 h-2 rounded-full bg-health"></span>
+          <span data-design-text-token="label-md" class="text-label-md">MODE OFFLINE</span>
+        </span>
+        <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase tracking-widest">
+          VERSI 1.0.4 • TANPA KONEKSI INTERNET
+        </span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm bg-surface-container/90 border border-outline px-4 py-1.5 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)]">
+        <span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">shield</span>
+        <span data-design-text-token="label-md" class="text-label-md text-on-surface uppercase">PENYIMPANAN LOKAL AKTIF</span>
+      </div>
+    </header>
+
+    <!-- Center-Left Game Logo -->
+    <section class="relative z-10 px-gutter-xl my-auto flex flex-col items-start gap-gutter-md max-w-2xl">
+      <div class="flex items-center gap-gutter-md">
+        <!-- Original Tactical Chevron & Crosshair Emblem -->
+        <div class="w-16 h-16 bg-surface-container border-2 border-primary flex items-center justify-center [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)]">
+          <svg viewBox="0 0 48 48" class="w-10 h-10 text-primary" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polygon points="24,6 40,20 34,20 24,11 14,20 8,20" fill="currentColor" stroke="none"></polygon>
+            <polygon points="24,18 40,32 34,32 24,23 14,32 8,32" fill="currentColor" stroke="none"></polygon>
+            <line x1="24" y1="34" x2="24" y2="43"></line>
+            <line x1="17" y1="39" x2="31" y2="39"></line>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span data-design-text-token="label-lg" class="text-label-lg text-primary uppercase tracking-widest">OPERASI TEMPUR TAKTIS</span>
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-on-surface uppercase tracking-wider drop-shadow-lg">
+            GARIS DEPAN
+          </h1>
+        </div>
+      </div>
+
+      <p data-design-text-token="body-lg" class="text-body-lg text-on-surface-variant max-w-xl text-pretty">
+        Pertempuran darat, kendaraan tempur, dan misi kampanye penuh yang dapat dimainkan kapan saja tanpa koneksi internet.
+      </p>
+    </section>
+
+    <!-- Bottom Loading Bar & Gameplay Tip -->
+    <footer class="relative z-10 px-gutter-xl pb-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Tip & Status Row -->
+      <div class="flex items-end justify-between gap-gutter-xl">
+        <!-- Gameplay Tip Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container/95 border border-outline px-5 py-3.5 max-w-2xl [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-primary text-[24px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;">tips_and_updates</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase tracking-wider">TIPS TAKTIS</span>
+            <p data-design-text-token="body-md" class="text-body-md text-on-surface">
+              Gunakan tembakan singkat di balik dinding beton dan manfaatkan peredam suara agar posisi Anda tidak terdeteksi patroli musuh.
+            </p>
+          </div>
+        </article>
+
+        <!-- Loading Percentage -->
+        <div class="flex flex-col items-end">
+          <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase tracking-wider">MEMUAT MEDAN TEMPUR...</span>
+          <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-primary tabular-nums">78%</span>
+        </div>
+      </div>
+
+      <!-- Tactical Progress Track -->
+      <div class="w-full h-4 bg-surface-container-low border border-outline p-0.5 [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)]">
+        <div class="h-full w-[78%] bg-primary relative">
+          <div class="absolute right-0 top-0 bottom-0 w-3 bg-on-primary-container/60"></div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+
+</body></html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9. Teropong Sniper — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="relative min-h-[1024px] w-full overflow-hidden bg-surface select-none pb-24" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Long-Range Target View -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAn9Kn68_Cs5FIbLb9fNnIeX1Q4l6_JjMNpm3_JGmTyGR_OZsU9E24vBtVt6YAENVcz8kNMmI12q3AKqrhcPU02Bn3N0fT3-fPdkqayOi9ljekoOQ16b6aIurPXCrjDOJ_qLTwJR1MPjbrPnZuG75EcDQ1KlTPsCKns8senUCwdwAtsFg4wtPsMKIRL-0RqxumwUKYLUj5lsCJl0LXDl37K6mTW1Pzkze2JPgWbycScfPMJgdt5c9tqtpgDyhY" alt="Tampilan teropong penembak jitu Garis Depan" class="absolute inset-0 w-full h-full object-cover object-center">
+
+    <!-- Optical Scope Vignette Mask -->
+    <div class="pointer-events-none fixed inset-0 bg-[radial-gradient(circle_at_center,transparent_28%,rgba(14,17,16,0.92)_46%,#0E1110_62%)] z-10"></div>
+
+    <!-- Mil-Dot Crosshair Reticle -->
+    <div class="pointer-events-none fixed inset-0 flex items-center justify-center z-20">
+      <svg viewBox="0 0 400 400" class="w-[520px] h-[520px] text-on-surface" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="200" cy="200" r="170" stroke="#3E4A43" stroke-width="4"></circle>
+        <line x1="30" y1="200" x2="370" y2="200" opacity="0.85"></line>
+        <line x1="200" y1="30" x2="200" y2="370" opacity="0.85"></line>
+        <!-- Mil-dots -->
+        <circle cx="140" cy="200" r="2.5" fill="currentColor"></circle>
+        <circle cx="170" cy="200" r="2.5" fill="currentColor"></circle>
+        <circle cx="230" cy="200" r="2.5" fill="currentColor"></circle>
+        <circle cx="260" cy="200" r="2.5" fill="currentColor"></circle>
+        <circle cx="200" cy="140" r="2.5" fill="currentColor"></circle>
+        <circle cx="200" cy="170" r="2.5" fill="currentColor"></circle>
+        <circle cx="200" cy="230" r="2.5" fill="currentColor"></circle>
+        <circle cx="200" cy="260" r="2.5" fill="currentColor"></circle>
+        <circle cx="200" cy="200" r="3" fill="#F2A624" stroke="none"></circle>
+      </svg>
+    </div>
+
+    <!-- TOP HUD READOUTS -->
+    <header class="relative z-30 flex items-start justify-between px-gutter-xl pt-gutter-lg">
+      <div class="bg-surface-container/90 border border-outline px-4 py-2.5 flex items-center gap-5">
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">PEMBESARAN</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">8.0X</span>
+        </div>
+        <div class="flex flex-col border-l border-outline pl-4">
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">JARAK TARGET</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface tabular-nums">285 M</span>
+        </div>
+        <div class="flex flex-col border-l border-outline pl-4">
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">ANGIN</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-health tabular-nums">1.2 m/s →</span>
+        </div>
+      </div>
+
+      <div class="bg-surface-container/90 border border-outline px-4 py-2 flex items-center gap-3">
+        <span data-design-text-token="label-md" class="text-label-md text-primary uppercase">PELURU:</span>
+        <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">5 / 25</span>
+      </div>
+    </header>
+
+    <!-- BOTTOM CONTROLS -->
+    <footer class="fixed bottom-0 left-0 right-0 z-30 flex items-end justify-between px-gutter-xl pb-gutter-lg">
+      <button type="button" class="min-h-14 px-5 bg-surface-container/90 border border-outline hover:border-primary text-on-surface [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2 cursor-pointer">
+        <span class="material-symbols-outlined text-primary text-[22px]">air</span>
+        <span data-design-text-token="label-lg" class="text-label-lg uppercase">TAHAN NAPAS</span>
+      </button>
+
+      <div class="flex items-center gap-gutter-md">
+        <button type="button" class="min-h-14 px-5 bg-surface-container/90 border border-outline hover:border-primary text-on-surface [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2 cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]">zoom_out</span>
+          <span data-design-text-token="label-lg" class="text-label-lg uppercase">KELUAR BIDIK</span>
+        </button>
+
+        <button type="button" class="w-24 h-24 rounded-full bg-primary/90 text-on-primary border-4 border-on-primary/30 hover:bg-primary flex flex-col items-center justify-center shadow-2xl cursor-pointer">
+          <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: &#39;FILL&#39; 1;">gps_fixed</span>
+          <span data-design-text-token="label-md" class="text-label-md uppercase">TEMBAK</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

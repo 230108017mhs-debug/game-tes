@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. Seragam Prajurit — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="min-h-[1024px] w-full bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Consistent Top Header -->
+    <header class="flex items-center justify-between px-gutter-xl py-gutter-md bg-surface-container-low border-b border-outline">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali ke Perlengkapan" class="min-w-12 min-h-12 bg-surface-container-high text-on-surface border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase tracking-wide">
+            SERAGAM PRAJURIT
+          </h1>
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">PILIH KAMUFLASE TEMPUR SESUAI MEDAN</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-secondary-container text-on-secondary-container border border-secondary uppercase">
+          <span class="w-2 h-2 rounded-full bg-health"></span>
+          <span data-design-text-token="label-sm" class="text-label-sm">MODE OFFLINE</span>
+        </span>
+        <div class="min-h-12 px-4 bg-surface-container border border-outline [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">monetization_on</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">14.850</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 2-Column Skins Grid & Soldier Preview -->
+    <main class="flex-1 grid grid-cols-12 gap-gutter-lg px-gutter-xl py-gutter-lg items-stretch">
+      <!-- Left: 5 Uniforms Grid -->
+      <section class="col-span-7 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase">KOLEKSI SERAGAM (5 UNIT)</h2>
+          <span data-design-text-token="label-md" class="text-label-md text-primary uppercase">3 TERBUKA • 2 TERKUNCI</span>
+        </div>
+
+        <div role="listbox" aria-label="Daftar Seragam" class="grid grid-cols-3 gap-gutter-md flex-1">
+          <!-- 1. Rimba (Equipped) -->
+          <div role="option" aria-selected="true" tabindex="0" class="bg-surface-container-high border-2 border-primary p-4 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col justify-between cursor-pointer">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 bg-secondary border border-outline"></span>
+              <span class="px-2 py-0.5 bg-primary text-on-primary text-label-sm uppercase">DIPAKAI</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase">SERAGAM RIMBA</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Kamuflase hutan tropis standar pasukan darat.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="text-label-sm text-health uppercase">TERBUKA</span>
+          </div>
+
+          <!-- 2. Gurun (Unlocked) -->
+          <div role="option" aria-selected="false" tabindex="0" class="bg-surface-container-high border border-outline hover:border-primary p-4 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col justify-between cursor-pointer">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 bg-primary-container border border-outline"></span>
+              <span class="px-2 py-0.5 bg-secondary-container text-on-secondary-container border border-secondary text-label-sm uppercase">DIMILIKI</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase">SERAGAM GURUN</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Pola pasir kering untuk operasi wilayah gurun.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="text-label-sm text-health uppercase">TERBUKA</span>
+          </div>
+
+          <!-- 3. Medis (Unlocked) -->
+          <div role="option" aria-selected="false" tabindex="0" class="bg-surface-container-high border border-outline hover:border-primary p-4 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col justify-between cursor-pointer">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 bg-health/30 border border-health flex items-center justify-center">
+                <span class="material-symbols-outlined text-health text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">medical_services</span>
+              </span>
+              <span class="px-2 py-0.5 bg-secondary-container text-on-secondary-container border border-secondary text-label-sm uppercase">DIMILIKI</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface uppercase">SERAGAM MEDIS</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Dilengkapi kantong medis &amp; tanda palang taktis.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="text-label-sm text-health uppercase">+15% PEMULIHAN</span>
+          </div>
+
+          <!-- 4. Salju (Locked) -->
+          <div role="option" aria-selected="false" aria-disabled="true" tabindex="-1" class="bg-surface-container-high border border-outline-variant p-4 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 bg-on-surface-variant border border-outline"></span>
+              <span class="material-symbols-outlined text-on-surface-variant text-[22px]">lock</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-variant uppercase">SERAGAM SALJU</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Kamuflase putih dingin untuk puncak pegunungan.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase">BUKA DI MISI 10 • 2.500 KOIN</span>
+          </div>
+
+          <!-- 5. Malam (Locked) -->
+          <div role="option" aria-selected="false" aria-disabled="true" tabindex="-1" class="bg-surface-container-high border border-outline-variant p-4 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex flex-col justify-between">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 bg-surface border border-outline"></span>
+              <span class="material-symbols-outlined text-on-surface-variant text-[22px]">lock</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface-variant uppercase">SERAGAM MALAM</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">Seragam hitam taktis operasi penyusupan malam.</p>
+            </div>
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase">BUKA DI MISI 12 • 3.200 KOIN</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right: Soldier Skin Preview & Equip Action -->
+      <aside class="col-span-5 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="text-label-sm text-primary uppercase">SERAGAM TERPILIH</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase">SERAGAM RIMBA</h2>
+          </div>
+          <span class="px-3 py-1 bg-primary-container text-on-primary-container border border-primary text-label-md uppercase">TERPASANG</span>
+        </div>
+
+        <div class="relative flex-1 min-h-[340px] bg-surface border border-outline-variant overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1mcLZOfc4Dwlw_8PG1MO64CFXnCs407RUkAgJ4P3byxxsQRJRuL-yaguw9DbFPDjNhLOU7aWYfjSdUl1l8G0WmpIqamINll1kZM0fVSVA5DUOMV_2jyeGU2SZ4PVS2gywNpeCF2NKkXTawhHbdHpKJKxiOeSvKyREVjRhvSyTY5ZBrHx1GXwMSh9L3q3Yyr5N4AyzDERfeaY5nWoc3LIWT03PanDKC0KYuqcHO3xIsx08hHTyL7-5ZQ55a2IS9g" alt="Pratinjau Seragam Rimba" class="w-full h-full object-cover object-center">
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-14 px-5 bg-surface-container-high text-on-surface border border-outline hover:border-primary font-label uppercase [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center justify-center cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">BELI SERAGAM</span>
+          </button>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-14 px-5 bg-primary text-on-primary font-headline uppercase border border-primary/80 hover:bg-primary/90 [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center justify-center cursor-pointer">
+            <span data-design-text-token="label-lg" class="text-label-lg">PAKAI SERAGAM</span>
+          </button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+
+</body></html>

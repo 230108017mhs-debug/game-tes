@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang="id" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. Peta Kampanye — Garis Depan</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F2A624',
+        'on-primary': '#1A1200',
+        'primary-container': '#3D2905',
+        'on-primary-container': '#FFDDB3',
+        'secondary': '#5C6B3A',
+        'on-secondary': '#EDEAE0',
+        'secondary-container': '#283509',
+        'on-secondary-container': '#D8EAAD',
+        'surface': '#0E1110',
+        'surface-container-low': '#141816',
+        'surface-container': '#1A201D',
+        'surface-container-high': '#232B27',
+        'surface-container-highest': '#2E3833',
+        'on-surface': '#EDEAE0',
+        'on-surface-variant': '#B4B1A6',
+        'outline': '#3E4A43',
+        'outline-variant': '#28302B',
+        'health': '#6FBF73',
+        'on-health': '#0B1A0C',
+        'danger': '#C93F2E',
+        'on-danger': '#FFFFFF',
+        'scrim': '#070908',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Black Ops One"', 'sans-serif'],
+        'headline': ['"Black Ops One"', 'sans-serif'],
+        'title': ['"Barlow Condensed"', 'sans-serif'],
+        'body': ['"Barlow Condensed"', 'sans-serif'],
+        'label': ['"Barlow Condensed"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '26px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '26px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '22px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '180ms',
+        'surface-exit': '120ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;family=Black+Ops+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body m-0 p-0">
+  <div class="min-h-[1024px] w-full bg-surface flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Consistent Top Header -->
+    <header class="flex items-center justify-between px-gutter-xl py-gutter-md bg-surface-container-low border-b border-outline">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Kembali ke Beranda" class="min-w-[48px] min-h-[48px] bg-surface-container-high text-on-surface border border-outline hover:border-primary hover:text-primary [clip-path:polygon(6px_0,100%_0,100%_calc(100%-6px),calc(100%-6px)_100%,0_100%,0_6px)] flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase tracking-wide">
+            PETA KAMPANYE
+          </h1>
+          <span data-design-text-token="label-sm" class="text-label-sm text-on-surface-variant uppercase">15 MISI OPERASI DI 5 WILAYAH TEMPUR</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <div class="min-h-[48px] px-4 bg-surface-container border border-outline [clip-path:polygon(8px_0,100%_0,100%_calc(100%-8px),calc(100%-8px)_100%,0_100%,0_8px)] flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface tabular-nums">11 / 45 BINTANG</span>
+        </div>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-secondary-container text-on-secondary-container border border-secondary uppercase">
+          <span class="w-2 h-2 rounded-full bg-health"></span>
+          <span data-design-text-token="label-sm" class="text-label-sm">MODE OFFLINE</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- 5 Region Tabs -->
+    <div class="px-gutter-xl pt-gutter-md">
+      <div role="tablist" aria-label="Wilayah Kampanye" class="grid grid-cols-5 gap-gutter-sm bg-surface-container-low p-1.5 border border-outline">
+        <button role="tab" aria-selected="true" tabindex="0" class="min-h-[48px] px-4 bg-primary text-on-primary font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">1. HUTAN TROPIS</span>
+        </button>
+        <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-4 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">2. GURUN PASIR</span>
+        </button>
+        <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-4 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">3. DESA PERBATASAN</span>
+        </button>
+        <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-4 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">4. PUNCAK SALJU</span>
+        </button>
+        <button role="tab" aria-selected="false" tabindex="-1" class="min-h-[48px] px-4 bg-surface-container text-on-surface-variant hover:text-on-surface font-label uppercase cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">5. KOTA HANCUR</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tactical Map Canvas with 15 Mission Pins -->
+    <main class="flex-1 px-gutter-xl py-gutter-lg relative flex gap-gutter-lg">
+      <div class="relative flex-1 bg-surface-container border border-outline overflow-hidden [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOEN6LRASmoadGVJWV40UY5770L1RYQVQejTEd2bgOqvFAJGvMEcb7UfUB-_tODh5U4x4CAAnAKULbeNOe1gQ5J_1L4ew6J-eJrBJ7XXVp6GUUUaXlWkC0KIs8zi28n8pr6OWZ837iZu3KhphjusF2Qw2K82J-FpF_MkdNiZGh5SRfudgH81YdxFpvODBzw-Arbc3SqSJCulzwPuz4krQjq7rDNE0WMUcgqBlzodbpOFIbkiL64bu5x50A2xSI3b4" alt="Peta taktis 5 wilayah Garis Depan" class="w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-surface/35"></div>
+
+        <!-- Region 1: Hutan (Missions 1-3 Completed) -->
+        <div class="absolute top-[22%] left-[8%] flex flex-col items-center gap-1">
+          <button type="button" class="min-w-[48px] min-h-[48px] px-3 bg-secondary border-2 border-health text-on-secondary flex items-center gap-1 cursor-pointer">
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">01</span>
+            <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">3</span>
+          </button>
+        </div>
+
+        <div class="absolute top-[46%] left-[14%] flex flex-col items-center gap-1">
+          <button type="button" class="min-w-[48px] min-h-[48px] px-3 bg-secondary border-2 border-health text-on-secondary flex items-center gap-1 cursor-pointer">
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">02</span>
+            <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">3</span>
+          </button>
+        </div>
+
+        <div class="absolute top-[68%] left-[19%] flex flex-col items-center gap-1">
+          <button type="button" class="min-w-[48px] min-h-[48px] px-3 bg-secondary border-2 border-health text-on-secondary flex items-center gap-1 cursor-pointer">
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">03</span>
+            <span class="material-symbols-outlined text-primary text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">2</span>
+          </button>
+        </div>
+
+        <!-- Region 2: Gurun (Mission 04 Active, 05-06 Locked) -->
+        <div class="absolute top-[28%] left-[34%] flex flex-col items-center gap-1">
+          <button type="button" class="min-w-[56px] min-h-[56px] px-3 bg-primary border-2 border-on-surface text-on-primary shadow-xl flex items-center gap-1.5 cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">my_location</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md tabular-nums">04</span>
+          </button>
+          <span class="px-2 py-0.5 bg-surface-container/95 border border-primary text-label-sm text-primary uppercase">TARGET AKTIF</span>
+        </div>
+
+        <div class="absolute top-[55%] left-[38%]">
+          <button type="button" aria-label="Misi 05 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-outline text-on-surface-variant flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">05</span>
+          </button>
+        </div>
+
+        <div class="absolute top-[74%] left-[44%]">
+          <button type="button" aria-label="Misi 06 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-outline text-on-surface-variant flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">06</span>
+          </button>
+        </div>
+
+        <!-- Region 3: Desa (07-09 Locked) -->
+        <div class="absolute top-[20%] left-[56%]">
+          <button type="button" aria-label="Misi 07 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-outline text-on-surface-variant flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">07</span>
+          </button>
+        </div>
+        <div class="absolute top-[45%] left-[60%]">
+          <button type="button" aria-label="Misi 08 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-outline text-on-surface-variant flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">08</span>
+          </button>
+        </div>
+        <div class="absolute top-[68%] left-[63%]">
+          <button type="button" aria-label="Misi 09 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-outline text-on-surface-variant flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">09</span>
+          </button>
+        </div>
+
+        <!-- Region 4: Salju (10-12 Locked) -->
+        <div class="absolute top-[18%] left-[76%]">
+          <button type="button" aria-label="Misi 10 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-outline text-on-surface-variant flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">10</span>
+          </button>
+        </div>
+        <div class="absolute top-[42%] left-[78%]">
+          <button type="button" aria-label="Misi 11 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-outline text-on-surface-variant flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">11</span>
+          </button>
+        </div>
+
+        <!-- Region 5: Kota Hancur (12-15 Locked) -->
+        <div class="absolute top-[65%] left-[84%]">
+          <button type="button" aria-label="Misi 15 Terkunci" class="min-w-[48px] min-h-[48px] px-2.5 bg-surface-container/90 border border-danger text-on-surface flex items-center gap-1 cursor-not-allowed">
+            <span class="material-symbols-outlined text-danger text-[16px]">lock</span>
+            <span data-design-text-token="label-md" class="text-label-md tabular-nums">15</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Side Selected Mission Card -->
+      <aside class="w-80 bg-surface-container border border-outline p-5 [clip-path:polygon(14px_0,100%_0,100%_calc(100%-14px),calc(100%-14px)_100%,0_100%,0_14px)] flex flex-col justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+            <span data-design-text-token="label-md" class="text-label-md text-primary uppercase">MISI 04 / 15</span>
+            <span data-design-text-token="label-sm" class="text-label-sm px-2 py-0.5 bg-primary-container text-on-primary-container border border-primary uppercase">TERBUKA</span>
+          </div>
+
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface uppercase">BENTENG RIMBA</h2>
+          <p data-design-text-token="body-md" class="text-body-md text-on-surface-variant">
+            Wilayah: Hutan Tropis. Rebut menara komunikasi utama dan hancurkan 2 baterai artileri sebelum bala bantuan tiba.
+          </p>
+
+          <div class="flex flex-col gap-gutter-sm bg-surface-container-low border border-outline-variant p-3">
+            <div class="flex justify-between">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase">KESULITAN</span>
+              <span data-design-text-token="label-md" class="text-label-md text-primary uppercase">NORMAL</span>
+            </div>
+            <div class="flex justify-between">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase">HADIAH KOIN</span>
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface tabular-nums">+1.200 Koin</span>
+            </div>
+            <div class="flex justify-between">
+              <span data-design-text-token="label-md" class="text-label-md text-on-surface-variant uppercase">KENDARAAN</span>
+              <span data-design-text-token="label-md" class="text-label-md text-health uppercase">JIP TAKTIS</span>
+            </div>
+          </div>
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full min-h-[56px] px-6 py-3 bg-primary text-on-primary font-headline uppercase tracking-wider border border-primary/80 hover:bg-primary/90 [clip-path:polygon(10px_0,100%_0,100%_calc(100%-10px),calc(100%-10px)_100%,0_100%,0_10px)] flex items-center justify-center gap-2 cursor-pointer">
+          <span data-design-text-token="label-lg" class="text-label-lg">PENGARAHAN MISI</span>
+          <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </button>
+      </aside>
+    </main>
+  </div>
+
+
+</body></html>
